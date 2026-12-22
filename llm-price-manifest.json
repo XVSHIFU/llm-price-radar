@@ -160,7 +160,7 @@
     "openai-api": {
       "status": "failed",
       "count": 4,
-      "last_attempt": "2026-12-21T06:07:53+00:00",
+      "last_attempt": "2026-12-22T06:57:57+00:00",
       "last_parsed": "2026-10-20T05:10:35+00:00",
       "review_count": 1,
       "message": "页面已获取，但解析结果为空；保留旧数据"
@@ -168,37 +168,37 @@
     "claude-api": {
       "status": "parsed",
       "message": "页面已获取，但解析结果为空；保留旧数据",
-      "last_attempt": "2026-12-21T06:07:53+00:00",
-      "count": 21,
-      "last_parsed": "2026-12-21T06:07:53+00:00",
-      "review_count": 4
+      "last_attempt": "2026-12-22T06:57:57+00:00",
+      "count": 23,
+      "last_parsed": "2026-12-22T06:57:57+00:00",
+      "review_count": 6
     },
     "xai-api": {
       "status": "parsed",
       "count": 4,
-      "last_attempt": "2026-12-21T06:07:53+00:00",
-      "last_parsed": "2026-12-21T06:07:53+00:00",
+      "last_attempt": "2026-12-22T06:57:57+00:00",
+      "last_parsed": "2026-12-22T06:57:57+00:00",
       "review_count": 3
     },
     "deepseek-api": {
       "status": "parsed",
       "count": 2,
-      "last_attempt": "2026-12-21T06:07:53+00:00",
-      "last_parsed": "2026-12-21T06:07:53+00:00",
+      "last_attempt": "2026-12-22T06:57:57+00:00",
+      "last_parsed": "2026-12-22T06:57:57+00:00",
       "review_count": 0,
       "message": "页面已获取，但解析结果为空；保留旧数据"
     },
     "zhipu-api": {
       "status": "parsed",
       "count": 34,
-      "last_attempt": "2026-12-21T06:07:53+00:00",
-      "last_parsed": "2026-12-21T06:07:53+00:00",
+      "last_attempt": "2026-12-22T06:57:57+00:00",
+      "last_parsed": "2026-12-22T06:57:57+00:00",
       "review_count": 8
     },
     "google-api": {
       "status": "failed",
       "message": "页面已获取，但解析结果为空；保留旧数据",
-      "last_attempt": "2026-12-21T06:07:53+00:00",
+      "last_attempt": "2026-12-22T06:57:57+00:00",
       "count": 8,
       "last_parsed": "2026-11-02T06:40:33+00:00",
       "review_count": 4
@@ -206,7 +206,7 @@
     "kimi-api": {
       "status": "failed",
       "count": 4,
-      "last_attempt": "2026-12-21T06:07:53+00:00",
+      "last_attempt": "2026-12-22T06:57:57+00:00",
       "last_parsed": "2026-10-20T05:10:35+00:00",
       "review_count": 1,
       "message": "页面已获取，但解析结果为空；保留旧数据"
@@ -214,32 +214,32 @@
     "minimax-api": {
       "status": "parsed",
       "count": 11,
-      "last_attempt": "2026-12-21T06:07:53+00:00",
-      "last_parsed": "2026-12-21T06:07:53+00:00",
+      "last_attempt": "2026-12-22T06:57:57+00:00",
+      "last_parsed": "2026-12-22T06:57:57+00:00",
       "review_count": 9,
       "message": "解析数量较上次减少超过一半；保留该来源旧数据"
     },
     "aliyun-api": {
       "status": "parsed",
       "count": 141,
-      "last_attempt": "2026-12-21T06:07:53+00:00",
-      "last_parsed": "2026-12-21T06:07:53+00:00",
+      "last_attempt": "2026-12-22T06:57:57+00:00",
+      "last_parsed": "2026-12-22T06:57:57+00:00",
       "review_count": 19,
       "message": "<urlopen error _ssl.c:993: The handshake operation timed out>"
     },
     "volcengine-api": {
       "status": "manual",
       "message": "需要人工维护",
-      "last_attempt": "2026-12-21T06:07:53+00:00"
+      "last_attempt": "2026-12-22T06:57:57+00:00"
     },
     "zai-api": {
       "status": "manual",
       "message": "需要人工维护",
-      "last_attempt": "2026-12-21T06:07:53+00:00"
+      "last_attempt": "2026-12-22T06:57:57+00:00"
     }
   },
   "content_hashes": {
-    "models": "297a9f3cf7a60258ee376394244b99e8525935445b3350438f9577bd794affa5",
+    "models": "75699a89567b3b9ecfa167dc4311cbe2436c1ccc8ca4393e32f0389ec853db95",
     "plans": "8a673bfecf3a88df8b4f3fb70f2b4a14a2b866556443dca0265a0010e8565ff3"
   }
 }
